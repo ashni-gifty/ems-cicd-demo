@@ -66,7 +66,7 @@ class LoginAPIView(APIView):
                 return Response(response,status=status.HTTP_200_OK)
             else:
                 response = {"status":status.HTTP_401_UNAUTHORIZED,
-                            "message":"Invalid username and password"}
+                            "message":"So Sorry !!! Invalid username and password"}
                 return Response(response, status=status.HTTP_401_UNAUTHORIZED)   
         
         else:
